@@ -1,0 +1,27 @@
+{
+  "name": "hacker-terminal-animation",
+  "version": "1.0.0",
+  "description": "Hacker terminal animation with green text typing effect",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion bundle",
+    "render": "remotion render HackerTerminal out/video.mp4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:20704/git/Vegalenator/Video"
+  },
+  "keywords": ["remotion", "animation", "hacker", "terminal"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@remotion/bundler": "^4.0.407",
+    "@remotion/cli": "^4.0.407",
+    "@types/react": "^19.2.8",
+    "@types/react-dom": "^19.2.3",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "remotion": "^4.0.407",
+    "typescript": "^5.9.3"
+  }
+}
